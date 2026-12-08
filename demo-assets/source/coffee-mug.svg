@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f3ece2"/>
+  <rect x="860" y="120" width="220" height="280" rx="12" fill="#e6dccd"/>
+  <rect x="880" y="140" width="180" height="240" rx="8" fill="#cfe3f2"/>
+  <rect y="620" width="1200" height="280" fill="#b9895c"/>
+  <path d="M0 700 H1200 M0 790 H1200" stroke="#a87a4f" stroke-width="5"/>
+  <ellipse cx="610" cy="660" rx="200" ry="26" fill="#a07049"/>
+  <!-- steam -->
+  <path d="M540 330 Q510 290 540 250 Q570 210 540 170" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M600 320 Q570 280 600 240 Q630 200 600 160" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M660 330 Q630 290 660 250 Q690 210 660 170" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <!-- handle -->
+  <circle cx="742" cy="505" r="66" fill="none" stroke="#1e4fa8" stroke-width="38"/>
+  <!-- mug -->
+  <rect x="470" y="385" width="260" height="270" rx="34" fill="#1e4fa8"/>
+  <ellipse cx="600" cy="388" rx="130" ry="28" fill="#173d82"/>
+  <ellipse cx="600" cy="390" rx="112" ry="19" fill="#6b3e1f"/>
+  <path d="M600 560 C540 520 548 470 580 470 C594 470 600 482 600 490 C600 482 606 470 620 470 C652 470 660 520 600 560 Z" fill="#ffffff"/>
+</svg>

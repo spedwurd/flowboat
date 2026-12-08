@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#fdebd3"/>
+  <path d="M0 70 Q300 150 600 70 Q900 150 1200 70" fill="none" stroke="#8a6d4b" stroke-width="4"/>
+  <g>
+    <path d="M60 86 L120 98 L84 160 Z" fill="#5b8fd6"/><path d="M180 108 L240 116 L206 178 Z" fill="#f2b705"/>
+    <path d="M300 116 L360 116 L330 180 Z" fill="#0f6e5f"/><path d="M420 108 L480 98 L452 164 Z" fill="#e78fb3"/>
+    <path d="M720 98 L780 108 L746 164 Z" fill="#5b8fd6"/><path d="M840 116 L900 116 L870 180 Z" fill="#f2b705"/>
+    <path d="M960 116 L1020 108 L992 176 Z" fill="#0f6e5f"/><path d="M1080 98 L1140 86 L1114 156 Z" fill="#e78fb3"/>
+  </g>
+  <!-- hair (back) -->
+  <ellipse cx="600" cy="300" rx="108" ry="112" fill="#3b2416"/>
+  <rect x="492" y="300" width="216" height="200" rx="50" fill="#3b2416"/>
+  <!-- body -->
+  <path d="M430 900 L445 525 Q460 430 600 420 Q740 430 755 525 L770 900 Z" fill="#0f6e5f"/>
+  <rect x="576" y="368" width="48" height="52" fill="#c68b62"/>
+  <!-- head -->
+  <circle cx="600" cy="300" r="80" fill="#c68b62"/>
+  <path d="M518 296 Q600 180 682 296 Q640 246 600 252 Q560 246 518 296 Z" fill="#3b2416"/>
+  <circle cx="572" cy="312" r="8" fill="#1c2b3a"/>
+  <circle cx="628" cy="312" r="8" fill="#1c2b3a"/>
+  <circle cx="556" cy="335" r="11" fill="#e48a7c" opacity="0.5"/>
+  <circle cx="644" cy="335" r="11" fill="#e48a7c" opacity="0.5"/>
+  <path d="M572 342 Q600 368 628 342" fill="none" stroke="#1c2b3a" stroke-width="6" stroke-linecap="round"/>
+  <!-- arms -->
+  <line x1="485" y1="525" x2="472" y2="650" stroke="#0f6e5f" stroke-width="62" stroke-linecap="round"/>
+  <line x1="715" y1="525" x2="728" y2="650" stroke="#0f6e5f" stroke-width="62" stroke-linecap="round"/>
+  <!-- cake -->
+  <ellipse cx="600" cy="692" rx="175" ry="24" fill="#ffffff"/>
+  <rect x="470" y="592" width="260" height="100" rx="14" fill="#f7c6d9"/>
+  <rect x="470" y="580" width="260" height="32" rx="14" fill="#fff4e8"/>
+  <circle cx="500" cy="614" r="12" fill="#fff4e8"/><circle cx="560" cy="618" r="10" fill="#fff4e8"/><circle cx="630" cy="614" r="12" fill="#fff4e8"/><circle cx="700" cy="618" r="10" fill="#fff4e8"/>
+  <rect x="540" y="538" width="12" height="46" rx="4" fill="#5b8fd6"/>
+  <rect x="594" y="538" width="12" height="46" rx="4" fill="#f2b705"/>
+  <rect x="648" y="538" width="12" height="46" rx="4" fill="#0f6e5f"/>
+  <ellipse cx="546" cy="524" rx="9" ry="15" fill="#f2b705"/><ellipse cx="546" cy="528" rx="4" ry="7" fill="#fff3b0"/>
+  <ellipse cx="600" cy="524" rx="9" ry="15" fill="#f2b705"/><ellipse cx="600" cy="528" rx="4" ry="7" fill="#fff3b0"/>
+  <ellipse cx="654" cy="524" rx="9" ry="15" fill="#f2b705"/><ellipse cx="654" cy="528" rx="4" ry="7" fill="#fff3b0"/>
+  <circle cx="470" cy="668" r="30" fill="#c68b62"/>
+  <circle cx="730" cy="668" r="30" fill="#c68b62"/>
+  <!-- table -->
+  <rect y="770" width="1200" height="130" fill="#c98b4a"/>
+  <rect y="770" width="1200" height="14" fill="#b07432"/>
+</svg>

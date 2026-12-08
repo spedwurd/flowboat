@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#efe6f5"/>
+  <rect x="120" y="140" width="240" height="180" rx="10" fill="#e1d2ec"/>
+  <rect y="770" width="1200" height="130" fill="#c9a27a"/>
+  <ellipse cx="640" cy="792" rx="200" ry="20" fill="#b38b62"/>
+  <g transform="rotate(-12 600 500)">
+    <rect x="576" y="70" width="48" height="350" fill="#6b3e1f"/>
+    <rect x="562" y="20" width="76" height="86" rx="12" fill="#3b2416"/>
+    <circle cx="552" cy="40" r="10" fill="#d9d9d9"/><circle cx="552" cy="80" r="10" fill="#d9d9d9"/>
+    <circle cx="648" cy="40" r="10" fill="#d9d9d9"/><circle cx="648" cy="80" r="10" fill="#d9d9d9"/>
+    <g stroke="#c9b28a" stroke-width="4"><line x1="576" y1="140" x2="624" y2="140"/><line x1="576" y1="200" x2="624" y2="200"/><line x1="576" y1="255" x2="624" y2="255"/><line x1="576" y1="305" x2="624" y2="305"/><line x1="576" y1="350" x2="624" y2="350"/></g>
+    <circle cx="600" cy="430" r="125" fill="#d58a3c"/>
+    <circle cx="600" cy="610" r="165" fill="#d58a3c"/>
+    <circle cx="600" cy="480" r="48" fill="#3b2416"/>
+    <circle cx="600" cy="480" r="58" fill="none" stroke="#a8641f" stroke-width="6"/>
+    <rect x="545" y="640" width="110" height="24" rx="8" fill="#3b2416"/>
+    <g stroke="#f5f5f5" stroke-width="2.5"><line x1="586" y1="60" x2="586" y2="652"/><line x1="595" y1="60" x2="595" y2="652"/><line x1="605" y1="60" x2="605" y2="652"/><line x1="614" y1="60" x2="614" y2="652"/></g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#dff3ff"/>
+  <circle cx="1060" cy="130" r="72" fill="#f2b705"/>
+  <g fill="#f4e9d8" stroke="#d9c6a8" stroke-width="4">
+    <rect x="40" y="430" width="40" height="230"/><rect x="140" y="430" width="40" height="230"/><rect x="240" y="430" width="40" height="230"/><rect x="340" y="430" width="40" height="230"/><rect x="440" y="430" width="40" height="230"/><rect x="540" y="430" width="40" height="230"/><rect x="640" y="430" width="40" height="230"/><rect x="740" y="430" width="40" height="230"/><rect x="840" y="430" width="40" height="230"/><rect x="940" y="430" width="40" height="230"/><rect x="1040" y="430" width="40" height="230"/><rect x="1140" y="430" width="40" height="230"/>
+    <rect x="0" y="480" width="1200" height="26"/><rect x="0" y="590" width="1200" height="26"/>
+  </g>
+  <rect y="640" width="1200" height="260" fill="#7fbf6a"/>
+  <!-- flowers -->
+  <g stroke="#3f8a3a" stroke-width="12" stroke-linecap="round"><line x1="240" y1="780" x2="240" y2="520"/><line x1="400" y1="790" x2="400" y2="470"/><line x1="560" y1="785" x2="560" y2="540"/></g>
+  <ellipse cx="270" cy="660" rx="36" ry="16" fill="#3f8a3a" transform="rotate(-30 270 660)"/>
+  <ellipse cx="370" cy="640" rx="36" ry="16" fill="#3f8a3a" transform="rotate(30 370 640)"/>
+  <g fill="#e78fb3"><circle cx="240" cy="470" r="34"/><circle cx="290" cy="505" r="34"/><circle cx="272" cy="562" r="34"/><circle cx="208" cy="562" r="34"/><circle cx="190" cy="505" r="34"/></g>
+  <circle cx="240" cy="520" r="28" fill="#f2b705"/>
+  <g fill="#8e7cc3"><circle cx="400" cy="420" r="36"/><circle cx="452" cy="458" r="36"/><circle cx="432" cy="518" r="36"/><circle cx="368" cy="518" r="36"/><circle cx="348" cy="458" r="36"/></g>
+  <circle cx="400" cy="470" r="30" fill="#f2b705"/>
+  <g fill="#f2b705"><circle cx="560" cy="492" r="32"/><circle cx="606" cy="526" r="32"/><circle cx="588" cy="580" r="32"/><circle cx="532" cy="580" r="32"/><circle cx="514" cy="526" r="32"/></g>
+  <circle cx="560" cy="540" r="26" fill="#b0601a"/>
+  <!-- watering can -->
+  <path d="M760 600 L700 520" stroke="#0f6e5f" stroke-width="22" stroke-linecap="round"/>
+  <ellipse cx="692" cy="512" rx="26" ry="14" fill="#0f6e5f" transform="rotate(-50 692 512)"/>
+  <path d="M760 560 L960 560 L940 790 L780 790 Z" fill="#14907c"/>
+  <path d="M800 560 Q860 450 920 560" fill="none" stroke="#0f6e5f" stroke-width="22"/>
+  <rect x="770" y="600" width="180" height="20" fill="#0f6e5f" opacity="0.4"/>
+  <ellipse cx="860" cy="800" rx="130" ry="16" fill="#6aa956"/>
+</svg>

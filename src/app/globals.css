@@ -1,0 +1,43 @@
+/* Global styles + the Familiar color palette.
+   Colors were chosen for high contrast (WCAG AAA for body text on cream) and calm feelings.
+   There is intentionally NO red anywhere in the patient experience. */
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf7f0;      /* page background: warm, softer than pure white */
+  --color-ink: #1c2b3a;        /* main text (≈13:1 contrast on cream) */
+  --color-muted: #4a5868;      /* secondary text (≈7:1) */
+  --color-primary: #1e4fa8;    /* main buttons, white text on top (≈7.5:1) */
+  --color-primary-dark: #173d82;
+  --color-calm: #0f6e5f;       /* success / "I got it" (teal, not green-vs-red) */
+  --color-calm-dark: #0b5649;
+  --color-soft: #e6edf7;       /* secondary buttons and cards */
+  --color-line: #cfd8e3;       /* borders */
+  --color-caution: #8a4b0f;    /* family-only destructive actions (deep amber, not red) */
+
+  --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  /* Respect the device's text-size setting while starting from a larger base. */
+  font-size: 112.5%; /* 18px */
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* Big, obvious focus ring for keyboard and switch-access users. */
+:focus-visible {
+  outline: 4px solid #f2b705;
+  outline-offset: 3px;
+}
+
+/* Respect people who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
